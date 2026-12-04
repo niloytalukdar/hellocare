@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #eaf2ff;
+  --background-end: #ffffff;
+  --foreground: #0e2a5c;
+  --brand-primary: #1d6fd8;
+  --brand-navy: #0e2a5c;
+  --brand-teal: #15afa8;
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --glass-shadow: 0 12px 36px rgba(14, 42, 92, 0.08);
+  --radius-card: 24px;
+  --radius-input: 16px;
+  --radius-pill: 999px;
+}
+
+.dark {
+  --background: #0a1426;
+  --background-end: #0d1b34;
+  --foreground: #eaf2ff;
+  --glass-bg: rgba(14, 29, 54, 0.74);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-primary: #1d6fd8;
+  --color-brand-navy: #0e2a5c;
+  --color-brand-teal: #15afa8;
+  --font-sans: var(--font-inter), var(--font-noto-bengali), system-ui, -apple-system, sans-serif;
+  --font-bengali: var(--font-noto-bengali), var(--font-inter), system-ui, sans-serif;
+  --radius-card: 24px;
+  --radius-input: 16px;
+  --radius-pill: 999px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(155deg, #dce9ff 0%, #edf4ff 50%, #f7faff 100%);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+html[lang="bn"] body {
+  font-family: var(--font-noto-bengali), var(--font-inter), system-ui, sans-serif;
+}
+
+.dark body {
+  background: radial-gradient(circle at top left, #102446 0%, #0a1426 52%, #070f1e 100%);
+  color: #eaf2ff;
+}
+
+/* Animated blurred ambient background blobs */
+.bg-blobs {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(76px);
+  opacity: 0.48;
+  will-change: transform;
+}
+
+.bg-blob-1 {
+  top: -8%;
+  left: -6%;
+  width: min(46vw, 520px);
+  height: min(46vw, 520px);
+  background: radial-gradient(circle, rgba(29, 111, 216, 0.34) 0%, rgba(29, 111, 216, 0) 70%);
+  animation: blobFloatOne 24s ease-in-out infinite alternate;
+}
+
+.bg-blob-2 {
+  top: 26%;
+  right: -8%;
+  width: min(42vw, 480px);
+  height: min(42vw, 480px);
+  background: radial-gradient(circle, rgba(21, 175, 168, 0.28) 0%, rgba(21, 175, 168, 0) 70%);
+  animation: blobFloatTwo 28s ease-in-out infinite alternate;
+}
+
+.bg-blob-3 {
+  bottom: -12%;
+  left: 24%;
+  width: min(44vw, 500px);
+  height: min(44vw, 500px);
+  background: radial-gradient(circle, rgba(96, 165, 250, 0.26) 0%, rgba(29, 111, 216, 0) 72%);
+  animation: blobFloatThree 32s ease-in-out infinite alternate;
+}
+
+.dark .bg-blob {
+  opacity: 0.16;
+}
+
+@keyframes blobFloatOne {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(36px, 28px, 0) scale(1.08);
+  }
+}
+
+@keyframes blobFloatTwo {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(-40px, 22px, 0) scale(1.06);
+  }
+}
+
+@keyframes blobFloatThree {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(24px, -30px, 0) scale(1.09);
+  }
+}
+
+/* Glass surface utilities */
+.glass {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.glass-pill {
+  border-radius: 999px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-input {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(29, 111, 216, 0.2);
+  color: #0e2a5c;
+  transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+.glass-input:focus {
+  outline: none;
+  border-color: #1d6fd8;
+  box-shadow: 0 0 0 3px rgba(29, 111, 216, 0.18);
+  background: rgba(255, 255, 255, 0.94);
+}
+
+.dark .glass-input {
+  background: rgba(15, 31, 58, 0.76);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #eaf2ff;
+}
+
+.dark .glass-input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.22);
+  background: rgba(18, 37, 70, 0.9);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .bg-blob {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* Dark mode filter for OpenStreetMap Leaflet tiles */
+.dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
+
+/* Subtle side dot-grid accent for wide screens (non-intrusive, behind content) */
+.bg-blobs {
+  background-image: radial-gradient(rgba(29, 111, 216, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.dark .bg-blobs {
+  background-image: radial-gradient(rgba(91, 160, 255, 0.08) 1px, transparent 1px);
+}
+
+/* Premium geometric side-rail & ambient rings for wide screens */
+@media (min-width: 1280px) {
+  .bg-blobs {
+    background-image:
+      radial-gradient(circle at 6% 24%, rgba(29, 111, 216, 0.08) 0, rgba(29, 111, 216, 0.08) 1px, transparent 1px),
+      radial-gradient(circle at 94% 68%, rgba(21, 175, 168, 0.08) 0, rgba(21, 175, 168, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(29, 111, 216, 0.04) 1px, transparent 1px),
+      radial-gradient(rgba(29, 111, 216, 0.07) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 120px 100%, 28px 28px;
+    background-position: 0 0, 0 0, center 0, 0 0;
+  }
+
+  .dark .bg-blobs {
+    background-image:
+      radial-gradient(circle at 6% 24%, rgba(91, 160, 255, 0.08) 0, rgba(91, 160, 255, 0.08) 1px, transparent 1px),
+      radial-gradient(circle at 94% 68%, rgba(21, 175, 168, 0.08) 0, rgba(21, 175, 168, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(91, 160, 255, 0.04) 1px, transparent 1px),
+      radial-gradient(rgba(91, 160, 255, 0.06) 1px, transparent 1px);
+  }
+}
