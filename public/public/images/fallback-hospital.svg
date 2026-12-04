@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" fill="none" role="img">
+<title>HelloCare branded healthcare illustration</title>
+<defs>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0788F5"/><stop offset="1" stop-color="#063D91"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08D0C4"/><stop offset="1" stop-color="#04AFAE"/></linearGradient>
+ <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C9FFFA"/><stop offset="1" stop-color="#DCEEFF"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".97"/><stop offset="1" stop-color="#E7F5FF" stop-opacity=".86"/></linearGradient>
+ <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<circle cx="460" cy="320" r="230" fill="#EAF7FF"/>
+<path d="M150 555h610" stroke="#9FC4E7" stroke-width="6" stroke-linecap="round"/>
+<rect x="345" y="155" width="275" height="400" rx="18" fill="#DCEEFF" stroke="#0878D9" stroke-width="6"/>
+<rect x="405" y="95" width="155" height="460" rx="14" fill="#EEF8FF" stroke="#0878D9" stroke-width="6"/>
+<path d="M482 135v91m-45-45h90" stroke="url(#teal)" stroke-width="19" stroke-linecap="round"/>
+<g fill="#9CCBF3"><rect x="369" y="282" width="44" height="58" rx="7"/><rect x="550" y="282" width="44" height="58" rx="7"/><rect x="369" y="378" width="44" height="58" rx="7"/><rect x="550" y="378" width="44" height="58" rx="7"/></g>
+<rect x="450" y="420" width="65" height="135" rx="9" fill="#75AEEA"/>
+<!-- ambulance -->
+<g transform="translate(80 410)">
+ <path d="M15 55Q15 35 38 35h130l42 43v75H15Z" fill="#FFFFFF" stroke="#0878D9" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M168 39h-35v39h75" fill="#DCEEFF" stroke="#0878D9" stroke-width="5" stroke-linejoin="round"/>
+ <rect x="149" y="51" width="28" height="22" rx="4" fill="#9CCBF3"/>
+ <path d="M83 70v42m-21-21h42" stroke="#08BFB8" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="61" cy="155" r="24" fill="#073D82"/><circle cx="61" cy="155" r="10" fill="#DCEEFF"/>
+ <circle cx="178" cy="155" r="24" fill="#073D82"/><circle cx="178" cy="155" r="10" fill="#DCEEFF"/>
+ <path d="M92 23h30" stroke="#08BFB8" stroke-width="8" stroke-linecap="round"/>
+</g>
+<path d="M660 170h48l17-24 18 48 20-75 20 52 15-16h35" stroke="#08BFB8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

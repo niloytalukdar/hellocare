@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" fill="none" role="img">
+<title>HelloCare branded healthcare illustration</title>
+<defs>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0788F5"/><stop offset="1" stop-color="#063D91"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08D0C4"/><stop offset="1" stop-color="#04AFAE"/></linearGradient>
+ <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C9FFFA"/><stop offset="1" stop-color="#DCEEFF"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".97"/><stop offset="1" stop-color="#E7F5FF" stop-opacity=".86"/></linearGradient>
+ <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<circle cx="450" cy="350" r="270" fill="#EAF7FF"/>
+<circle cx="450" cy="350" r="212" stroke="#8ADFD9" stroke-width="3" stroke-dasharray="8 13"/>
+<path d="M450 125c75 45 145 48 190 58v145c0 117-77 194-190 250-113-56-190-133-190-250V183c45-10 115-13 190-58Z" fill="url(#blue)" opacity=".10"/>
+<path d="M450 153c65 39 124 42 164 51v124c0 99-65 165-164 213-99-48-164-114-164-213V204c40-9 99-12 164-51Z" fill="url(#blue)"/>
+<path d="M450 253c-48-54-117 6-79 60l79 83 79-83c38-54-31-114-79-60Z" fill="url(#teal)"/>
+<path d="M302 361h65l25-37 30 75 34-111 31 75 23-30h87" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="260" y="535" width="380" height="75" rx="24" fill="url(#panel)" stroke="#FFFFFF" stroke-width="4"/>
+<text x="450" y="568" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#073D82">Care starts with connection</text>
+<text x="450" y="590" text-anchor="middle" font-family="Arial" font-size="13" fill="#52708F">A clearer path to the support you need</text>
+<circle cx="183" cy="270" r="26" fill="#D8F8F4"/><path d="M183 254v32m-16-16h32" stroke="#06BDB5" stroke-width="6" stroke-linecap="round"/>
+<circle cx="711" cy="440" r="20" fill="#DCEEFF"/><path d="m701 440 7 7 14-16" stroke="#0878D9" stroke-width="4" stroke-linecap="round"/>
+<path d="M135 475h55l17-22 20 45 21-65 21 42 17-17h42" stroke="#08BFB8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" fill="none" role="img">
+<title>HelloCare branded healthcare illustration</title>
+<defs>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0788F5"/><stop offset="1" stop-color="#063D91"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08D0C4"/><stop offset="1" stop-color="#04AFAE"/></linearGradient>
+ <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C9FFFA"/><stop offset="1" stop-color="#DCEEFF"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".97"/><stop offset="1" stop-color="#E7F5FF" stop-opacity=".86"/></linearGradient>
+ <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<ellipse cx="450" cy="620" rx="300" ry="30" fill="#0A4B9C" opacity=".10" filter="url(#soft)"/>
+<circle cx="450" cy="340" r="255" fill="#E9F7FF"/>
+<circle cx="450" cy="340" r="208" stroke="#8ADFD9" stroke-width="3" stroke-dasharray="7 13"/>
+<path d="M160 344c65-150 165-220 290-220s225 70 290 220" stroke="#08BDB7" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 13" opacity=".65"/>
+<!-- phone -->
+<rect x="328" y="92" width="244" height="470" rx="42" fill="#063D91" opacity=".12"/>
+<rect x="316" y="78" width="244" height="470" rx="42" fill="url(#blue)"/>
+<rect x="331" y="96" width="214" height="435" rx="29" fill="#FFFFFF"/>
+<rect x="405" y="108" width="66" height="7" rx="4" fill="#9EB5D2"/>
+<text x="352" y="155" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#073D82">HelloCare</text>
+<circle cx="520" cy="145" r="10" fill="#D9F8F5"/>
+<rect x="350" y="178" width="176" height="112" rx="19" fill="#EAF6FF"/>
+<circle cx="390" cy="232" r="24" fill="url(#teal)"/>
+<path d="M390 217v30m-15-15h30" stroke="white" stroke-width="6" stroke-linecap="round"/>
+<text x="426" y="223" font-family="Arial" font-size="13" font-weight="700" fill="#073D82">Care, connected</text>
+<text x="426" y="244" font-family="Arial" font-size="10" fill="#52708F">Support made simpler</text>
+<rect x="350" y="307" width="176" height="58" rx="14" fill="#FFFFFF" stroke="#D8E9F8" stroke-width="2"/>
+<circle cx="375" cy="336" r="12" fill="#D9F8F5"/><path d="m369 336 4 4 8-9" stroke="#05AFA8" stroke-width="2.5" stroke-linecap="round"/>
+<text x="397" y="340" font-family="Arial" font-size="12" fill="#174A83">Care options matched</text>
+<rect x="350" y="378" width="176" height="58" rx="14" fill="#FFFFFF" stroke="#D8E9F8" stroke-width="2"/>
+<circle cx="375" cy="407" r="12" fill="#E5F0FF"/><path d="M375 399v16m-8-8h16" stroke="#0878D9" stroke-width="2.5" stroke-linecap="round"/>
+<text x="397" y="411" font-family="Arial" font-size="12" fill="#174A83">People who care</text>
+<rect x="350" y="449" width="176" height="54" rx="15" fill="url(#teal)"/>
+<text x="438" y="482" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">Find care</text>
+<!-- donor card -->
+<rect x="54" y="242" width="218" height="140" rx="24" fill="url(#panel)" stroke="#FFFFFF" stroke-width="4"/>
+<circle cx="101" cy="292" r="25" fill="#DDF8F5"/><path d="M101 274c-17 12-16 28 0 38 16-10 17-26 0-38Z" fill="url(#teal)"/>
+<text x="140" y="284" font-family="Arial" font-size="14" font-weight="700" fill="#073D82">Donor match</text>
+<text x="140" y="306" font-family="Arial" font-size="11" fill="#52708F">A helping hand nearby</text>
+<rect x="82" y="342" width="160" height="8" rx="4" fill="#DCEAF8"/><rect x="82" y="342" width="118" height="8" rx="4" fill="url(#teal)"/>
+<!-- hospital card -->
+<rect x="628" y="270" width="220" height="158" rx="24" fill="url(#panel)" stroke="#FFFFFF" stroke-width="4"/>
+<rect x="682" y="306" width="112" height="83" rx="8" fill="#E1F0FF"/>
+<path d="M669 389h138M700 306v-20h76v20" stroke="#0878D9" stroke-width="5" stroke-linecap="round"/>
+<path d="M738 321v42m-21-21h42" stroke="url(#teal)" stroke-width="9" stroke-linecap="round"/>
+<rect x="696" y="367" width="17" height="22" rx="3" fill="#8ABCF0"/><rect x="763" y="367" width="17" height="22" rx="3" fill="#8ABCF0"/>
+<text x="738" y="414" text-anchor="middle" font-family="Arial" font-size="11" font-weight="700" fill="#174A83">Care network</text>
+<!-- pulse line -->
+<path d="M670 182h52l18-26 20 52 22-86 22 61 13-15h28" stroke="#08BFB8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="845" cy="168" r="9" fill="#08BFB8"/>
+<circle cx="270" cy="490" r="13" fill="#08C7BC"/><circle cx="650" cy="510" r="10" fill="#0878D9"/>
+</svg>

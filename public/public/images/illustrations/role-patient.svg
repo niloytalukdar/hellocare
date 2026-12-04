@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img">
+<title>HelloCare branded healthcare illustration</title>
+<defs>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0788F5"/><stop offset="1" stop-color="#063D91"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08D0C4"/><stop offset="1" stop-color="#04AFAE"/></linearGradient>
+ <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C9FFFA"/><stop offset="1" stop-color="#DCEEFF"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".97"/><stop offset="1" stop-color="#E7F5FF" stop-opacity=".86"/></linearGradient>
+ <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs><circle cx="50" cy="50" r="47" fill="#F2FAFF"/><circle cx="50" cy="31" r="14" fill="url(#blue)"/><path d="M18 86c3-22 14-34 32-34s29 12 32 34" fill="#DCEEFF" stroke="#0878D9" stroke-width="5"/><path d="M50 61v17m-9-8h18" stroke="#08BFB8" stroke-width="4" stroke-linecap="round"/></svg>
